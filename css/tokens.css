@@ -36,8 +36,8 @@
   --radius-l: 8px;
 
   /* Сетка */
-  --max-width: 1860px;
-  --page-pad: clamp(16px, 4vw, 42px);
+  --max-width: 1240px;
+  --page-pad: clamp(16px, 4vw, 32px);
 
   /* Толщина линий: одна на весь сайт */
   --line: 1px;          /* рамки, разделители, сетка */
