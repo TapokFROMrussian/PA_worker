@@ -151,7 +151,7 @@
 .contact-block a:hover { text-decoration-color: var(--blue); }
 
 /* ---------- Планшет и телефон ---------- */
-@media (max-width: 1200px) {
+@media (max-width: 1020px) {
   .mini-grid { grid-template-columns: repeat(2, 1fr); }
   .project-block__row { grid-template-columns: 1fr; }
   .project-block__preview { border-right: 0; border-bottom: 1px solid var(--border-subtle); }
